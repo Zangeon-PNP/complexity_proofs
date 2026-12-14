@@ -1,11 +1,11 @@
 {
   "name": "Lean 4 + Mathlib (Complexity Proofs)",
-  "image": "https://microsoft.com",
+  "image": "mcr.microsoft.com",
   "hostRequirements": {
     "cpus": 4,
     "memory": "8gb"
   },
-  "postCreateCommand": "curl https://lean-lang.org -sSf | sh -s -- -y --default-toolchain none && echo 'export PATH=\"$HOME/.elan/bin:$PATH\"' >> ~/.bashrc && ~/.elan/bin/lake exe cache get",
+  "postCreateCommand": "curl -sSf https://githubusercontent.com | sh -s -- -y --default-toolchain none && echo 'export PATH=\"$HOME/.elan/bin:$PATH\"' >> ~/.bashrc && ~/.elan/bin/lake exe cache get",
   "customizations": {
     "vscode": {
       "extensions": [
