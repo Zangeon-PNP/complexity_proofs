@@ -21,7 +21,7 @@
     ["imports",
      [["ComplexityProofs.TernaryCover transitive imports (public)",
        "00000000000006bb"],
-      ["ComplexityProofs.TernaryCover:importArts", "d3a52cc7d9567479"]]]]],
+      ["ComplexityProofs.TernaryCover:importArts", "a2a52880b03b244b"]]]]],
   ["libs",
    [["import dynlibs", "00000000000006bb"],
     ["package external libraries", "00000000000006bb"],
@@ -35,4 +35,4 @@
   ["Module.name: ComplexityProofs", "536b8ac93f3d2e46"],
   ["Package.id?: (some complexity_proofs)", "3dcb475177e036ac"],
   ["Module.leanArgs: #[]", "00000000000006bb"]],
- "depHash": "0ed6110559668f82"}
+ "depHash": "7716a8ff2fa0ba5b"}
