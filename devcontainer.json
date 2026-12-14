@@ -1,7 +1,6 @@
-mkdir -p .devcontainer && cat << 'EOF' > .devcontainer/devcontainer.json
 {
   "name": "Lean 4 + Mathlib (Complexity Proofs)",
-  "image": "https://microsoft.com",
+  "image": "microsoft.com",
   "hostRequirements": {
     "cpus": 4,
     "memory": "8gb"
@@ -15,4 +14,3 @@ mkdir -p .devcontainer && cat << 'EOF' > .devcontainer/devcontainer.json
     }
   }
 }
-EOF
